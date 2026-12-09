@@ -1,0 +1,1 @@
+# TugasAplikom2Naifa25030630058
